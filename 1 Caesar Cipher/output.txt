@@ -1,0 +1,17 @@
+C:\Users\Ketevan\PyCharmMiscProject\.venv\Scripts\python.exe C:\Users\Ketevan\Desktop\caesar_wordlist_score.py 
+Using built-in fallback wordlist (106 words).
+
+Top candidates (sorted by percent of tokens found in wordlist):
+
+Shift 14 — 100.0% (9 matches) — The Quick Brown Fox Jumps Over The Lazy Dog.
+Shift  0 —   0.0% (0 matches) — Hvs Eiwqy Pfckb Tcl Xiadg Cjsf Hvs Zonm Rcu.
+Shift  1 —   0.0% (0 matches) — Gur Dhvpx Oebja Sbk Whzcf Bire Gur Ynml Qbt.
+Shift  2 —   0.0% (0 matches) — Ftq Cguow Ndaiz Raj Vgybe Ahqd Ftq Xmlk Pas.
+Shift  3 —   0.0% (0 matches) — Esp Bftnv Mczhy Qzi Ufxad Zgpc Esp Wlkj Ozr.
+Shift  4 —   0.0% (0 matches) — Dro Aesmu Lbygx Pyh Tewzc Yfob Dro Vkji Nyq.
+
+Best candidate:
+Shift 14 — 100.0% (9 matches)
+The Quick Brown Fox Jumps Over The Lazy Dog.
+
+Process finished with exit code 0

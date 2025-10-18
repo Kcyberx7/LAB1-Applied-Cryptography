@@ -1,0 +1,32 @@
+C:\Users\Ketevan\PyCharmMiscProject\.venv\Scripts\python.exe C:\Users\Ketevan\PyCharmMiscProject\caesar_bruteforce_mznxpz.py 
+Ciphertext: mznxpz
+
+All 26 shifts:
+ 0: mznxpz
+ 1: lymwoy
+ 2: kxlvnx
+ 3: jwkumw
+ 4: ivjtlv
+ 5: huisku
+ 6: gthrjt
+ 7: fsgqis
+ 8: erfphr
+ 9: dqeogq
+10: cpdnfp
+11: bocmeo
+12: anbldn
+13: zmakcm
+14: ylzjbl
+15: xkyiak
+16: wjxhzj
+17: viwgyi
+18: uhvfxh
+19: tguewg
+20: sftdvf
+21: rescue  <-- likely
+22: qdrbtd
+23: pcqasc
+24: obpzrb
+25: naoyqa
+
+Process finished with exit code 0
